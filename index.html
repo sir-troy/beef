@@ -277,7 +277,10 @@ select.stencil{appearance:none;background:#000}
 .photo .initials{position:absolute;bottom:-14px;right:8px;font-family:'Bungee',Impact,sans-serif;font-size:110px;line-height:1;color:rgba(0,0,0,.18);z-index:0}
 .photo svg{position:absolute;left:50%;bottom:0;width:78%;transform:translateX(-50%);z-index:2;fill:#121212}
 .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.35);mix-blend-mode:multiply;z-index:2}
-.photo .soon{position:absolute;top:10px;right:-28px;transform:rotate(35deg);background:#111;color:var(--paper);font-family:'Bungee',Impact,sans-serif;font-size:9px;letter-spacing:.08em;padding:3px 30px;z-index:3}
+.photo svg.art{left:0;top:0;bottom:auto;width:100%;height:100%;transform:none}
+.art .b{fill:rgba(255,255,255,.24)}.art .b .p{fill:var(--bg)}.art .m .l{fill:none;stroke:#121212;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}.art .m .k{fill:none;stroke:var(--bg);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.art .m .p{fill:var(--bg)}
+.photo .cr{position:absolute;right:0;top:0;z-index:3;writing-mode:vertical-rl;max-height:70%;overflow:hidden;white-space:nowrap;background:rgba(17,17,17,.82);color:#fff;font:400 10px/1.2 system-ui,sans-serif;padding:7px 3px}
+.credit{font:400 12px/1.45 system-ui,sans-serif;margin-top:10px;color:#3a3a3a}.credit a{color:inherit;text-decoration:underline}
 .photo .heat{position:absolute;left:8px;top:8px;z-index:3;background:#111;color:#fff;font-family:'Bungee',Impact,sans-serif;font-size:10px;padding:4px 7px;transform:rotate(-3deg)}
 .pname{position:relative;z-index:4;margin:-30px -4px 0;font-size:36px;--sw:4px;transform:rotate(-3deg) skewX(-7deg)}
 .aka{font-family:'Permanent Marker',cursive;color:var(--red);font-size:17px;margin:10px 0 6px;transform:rotate(-1deg)}
@@ -503,7 +506,7 @@ html:has(#ui-splash.go)::-webkit-scrollbar-thumb,html:has(#ui-splash.go)::-webki
 <section id="roster" class="tint-dark">
   <div class="inner">
     <div class="block stitle t-lemon" data-text="THE ROSTER" data-depth="10"></div>
-    <p class="lede">The posters are ranked by fame, so the biggest names come first. Click a poster to open the case file with the full angles, the kantiyaw (what fans tease them about), bar ideas and battle history. <b style="color:var(--yellow)">To add a photo, drag an image onto any poster, or open the case file and click ADD PHOTO.</b> Your photos stay saved in this browser.</p>
+    <p class="lede">The posters are ranked by fame, so the biggest names come first. Click a poster to open the case file with the full angles, the kantiyaw (what fans tease them about), bar ideas and battle history. <b style="color:var(--yellow)">To add a photo, drag an image onto any poster, or open the case file and click ADD PHOTO.</b> Your photos stay saved in this browser. Photos with a free licence load from Wikipedia. Everybody else gets a drawing until a free photo exists.</p>
     <div class="controls">
       <input class="search" id="q" type="search" aria-label="Search emcees" placeholder="hanapin: Loonie, Tondo, 3GS…">
       <button class="stencil on" data-f="ALL">LAHAT</button>
@@ -617,9 +620,10 @@ html:has(#ui-splash.go)::-webkit-scrollbar-thumb,html:has(#ui-splash.go)::-webki
         <li><a href="https://www.sunstar.com.ph/manila/rapper-arrested-in-makati-drug-bust" target="_blank" rel="noopener">SunStar: Loonie arrest, Sept 2019</a></li>
         <li><a href="https://newsinfo.inquirer.net/?p=1219638" target="_blank" rel="noopener">Inquirer: Loonie freed on bail</a></li>
         <li><a href="https://en.wikipedia.org/wiki/Flow_G" target="_blank" rel="noopener">Wikipedia: Flow G vs 3 Digitz</a></li>
+        <li><a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons: photos with a free licence (credit on each photo)</a></li>
         <li><a href="https://vice.com/en/article/inside-fliptop-the-legendary-rap-battle-league-from-the-philippines" target="_blank" rel="noopener">VICE: Inside FlipTop</a></li>
       </ol>
-      <div class="tot"><span>TOTAL</span><span>13 SOURCES</span></div>
+      <div class="tot"><span>TOTAL</span><span>14 SOURCES</span></div>
       <div class="sub" style="margin-top:10px">Salamat po! Mag-ingay!</div>
     </div>
   </div>
@@ -641,7 +645,7 @@ html:has(#ui-splash.go)::-webkit-scrollbar-thumb,html:has(#ui-splash.go)::-webki
 <section class="be-d2" aria-labelledby="be3"><div class="be-in"><span class="be-rd" style="background:#ffd21f;color:#141414">Round 2</span><h2 id="be3">The mouth</h2><div class="be-2"><ul style="margin:0"><li><b>Look at the opponent,</b> not at the ceiling. The ceiling is where forgotten lines live.</li><li><b>Leave room for reactions.</b> If you talk over the laughter, the next setup is lost.</li><li><b>Change the volume.</b> A whisper after a loud line pulls everybody closer.</li><li><b>Practise standing up,</b> with noise around you. Reciting in bed is a different skill.</li><li><b>Have an exit</b> for the moment when your memory fails. A breath, a step, a repeated last line. It happens to champions too.</li></ul><div><h3>Where the line is</h3><p>Battle rap allows a great deal, and that does not mean everything belongs in it. Families did not sign up. Illness and grief win a gasp and lose the room. Jokes about where somebody was born say more about the writer than about the target. And an accusation of a crime is not a punchline: if it is wrong, a real person has to live with it, and you may have to answer for it.</p><p>The emcees who last are often friends backstage. They attack the character on the stage, and they know the difference.</p></div></div></div></section>
 <section class="be-w" aria-labelledby="be4"><div class="be-in"><h2 id="be4">Seven days before the mic</h2><div class="be-dy"><p><b>Days one and two</b> are for watching. See at least three battles of the opponent, including one they lost. Write down habits: how they begin, what they do when a joke fails, which words they repeat.</p><p><b>Days three and four</b> are for writing badly. Fill pages. Do not stop to fix anything.</p><p><b>Day five</b> is for cutting. Read everything to a friend who owes you nothing. If they do not react, the line goes.</p><p><b>Day six</b> is for memory. Learn the last round first, because it is the one you will be tired for.</p><p><b>Day seven</b> is for rest and one full run in the clothes you will wear. Arrive early and listen to how the room sounds while it is still empty.</p></div></div></section>
 <section class="be-3" aria-labelledby="be5"><div class="be-in"><span class="be-rd">Round 3</span><h2 id="be5">The handshake</h2><div class="be-2"><div><h3>After the battle</h3><p>Shake hands, thank whoever filmed it, and do not read the comments that night. Watch the recording a week later with the sound low and look only at the crowd. Their faces will tell you which lines worked. Keep those, learn why they worked, and let the rest go.</p></div><div><h3>In the crowd</h3><p>Come early if you want to stand near the front, and bring water and patience, since events are long. Phones down during the rounds is good manners, because the light distracts the emcees. React when a line is good, even if your favourite is the one being hit. Do not shout answers during a round. Everybody came to hear the two people in the middle.</p></div><div><h3>Why people keep watching</h3><p>It is easy to think that this is only about being rude. Stay for a full event and you will notice something else: hours of memorized writing, delivered without music to a crowd that cannot be fooled. It has the pressure of sport and the craft of poetry. Somewhere between those two, somebody from a small town becomes famous for a sentence.</p></div><div><h3>Rankings and rivalries</h3><p>The posters are ordered by fame, which is not the same as skill. An emcee with few battles may be better than one with many views. Heat measures how much people argue about somebody, and that can come from one single night. Use the filters to look for corners that you do not know: a city, a crew or the newest names. Discovering someone before your friends do is half of the fun.</p></div></div></div></section>
-<section class="be-k" aria-labelledby="be6"><div class="be-in"><h2 id="be6">Words from the crowd</h2><ul class="be-dc"><li><b>Angle:</b> the point of view of an attack. "You lost" is an insult. "You only win at home" is an angle.</li><li><b>Bar:</b> a line, or a small group of lines that work together.</li><li><b>Multi:</b> several syllables that rhyme in a row, not only the last one.</li><li><b>Setup and punch:</b> the first line prepares the ground, and the second one lands on it.</li><li><b>Haymaker:</b> a line so strong that the emcee has to stop and wait for the noise to end.</li><li><b>Rebuttal:</b> an answer made up on the spot, using what the opponent has just said.</li><li><b>Scheme:</b> many lines built around one theme, such as basketball, food or cars.</li><li><b>Name flip:</b> wordplay on the opponent's name.</li><li><b>Choke:</b> forgetting the lines. The cruelest silence in the room.</li><li><b>Style clash:</b> two emcees with opposite strengths, for example comedy against heavy writing.</li></ul><div class="be-2"><div><h3>What VERIFY means</h3>Because they come from news about a legal matter. A report or a charge is not a verdict, and the outcome may have changed after the article was written.</div><div><h3>May I use these angles?</h3>Use them as a starting point. Most of them have been heard before, so the credit goes to whoever finds a new turn.</div><div><h3>Photos I add</h3>No. They are saved in your browser on your device.</div><div><h3>Something wrong here?</h3><p>This wall is made by a fan, from public reports. Results get updated, cases are closed and people change. If a detail is old or unfair, send it through the Contact page with a link to a source, and it will be checked. If you are one of the emcees and want something corrected, write as well. You know your own story better than any article.</p></div></div></div></section>
+<section class="be-k" aria-labelledby="be6"><div class="be-in"><h2 id="be6">Words from the crowd</h2><ul class="be-dc"><li><b>Angle:</b> the point of view of an attack. "You lost" is an insult. "You only win at home" is an angle.</li><li><b>Bar:</b> a line, or a small group of lines that work together.</li><li><b>Multi:</b> several syllables that rhyme in a row, not only the last one.</li><li><b>Setup and punch:</b> the first line prepares the ground, and the second one lands on it.</li><li><b>Haymaker:</b> a line so strong that the emcee has to stop and wait for the noise to end.</li><li><b>Rebuttal:</b> an answer made up on the spot, using what the opponent has just said.</li><li><b>Scheme:</b> many lines built around one theme, such as basketball, food or cars.</li><li><b>Name flip:</b> wordplay on the opponent's name.</li><li><b>Choke:</b> forgetting the lines. The cruelest silence in the room.</li><li><b>Style clash:</b> two emcees with opposite strengths, for example comedy against heavy writing.</li></ul><div class="be-2"><div><h3>What VERIFY means</h3>Because they come from news about a legal matter. A report or a charge is not a verdict, and the outcome may have changed after the article was written.</div><div><h3>May I use these angles?</h3>Use them as a starting point. Most of them have been heard before, so the credit goes to whoever finds a new turn.</div><div><h3>Where do the photos come from?</h3>From Wikipedia, and only when the photographer gave them a free licence. The name of the photographer is on the photo. Photos that you add yourself are saved in your browser, on your device, and nobody else sees them.</div><div><h3>Something wrong here?</h3><p>This wall is made by a fan, from public reports. Results get updated, cases are closed and people change. If a detail is old or unfair, send it through the Contact page with a link to a source, and it will be checked. If you are one of the emcees and want something corrected, write as well. You know your own story better than any article.</p></div></div></div></section>
 </div>
 <script>
 { const t = document.getElementById('be-t'), v = document.getElementById('be-v'), S = Array.from({ length: 3 }, () => [[3, 3, 3], [3, 3, 3]]), J = ['Writing', 'Delivery', 'Crowd']; t.innerHTML = '<tr><th>Round</th>' + ['Red', 'Blue'].map(s => J.map(j => '<th>' + s + '<br>' + j + '</th>').join('')).join('') + '</tr>' + [0, 1, 2].map(r => '<tr><th>Round ' + (r + 1) + '</th>' + [0, 1].map(s => [0, 1, 2].map(j => '<td><button type="button" data-k="' + r + s + j + '"></button></td>').join('')).join('') + '</tr>').join('') + '<tr><th>Total</th><td colspan="3"></td><td colspan="3"></td></tr>'; const go = () => { t.querySelectorAll('button').forEach(b => { const [r, s, j] = b.dataset.k; b.textContent = S[r][s][j]; b.setAttribute('aria-label', 'Round ' + (+r + 1) + ', ' + ['red', 'blue'][s] + ', ' + J[j] + ': ' + S[r][s][j] + ' of 5') }); const T = [0, 1].map(s => S.flatMap(r => r[s]).reduce((a, b) => a + b)), c = t.querySelectorAll('td[colspan]'); T.forEach((x, i) => c[i].textContent = x); const W = S.map(r => Math.sign(r[0].reduce((a, b) => a + b) - r[1].reduce((a, b) => a + b))), d = T[0] - T[1]; v.textContent = !d ? 'Tie. Overtime!' : (d > 0 ? 'Red' : 'Blue') + ' takes it by ' + Math.abs(d) + '. Rounds: red ' + W.filter(x => x > 0).length + ', blue ' + W.filter(x => x < 0).length + '. Now defend it to your friends.' }; t.onclick = e => { const b = e.target.closest('button'); if (!b) return; const [r, s, j] = b.dataset.k; S[r][s][j] = S[r][s][j] % 5 + 1; go() }; go() }
@@ -1349,7 +1353,6 @@ const THEMES = ['t-ice','t-lemon','t-toxic','t-blood','t-gold'];
 const tagLabel = {CHAMP:"CHAMP",VETERAN:"OLD GOD",NEWGEN:"NEW GEN",CONTROVERSY:"CONTROVERSY",FINALIST:"FINALIST"};
 const heatBar = h => `<span class="bf-heat">${"<i class=on></i>".repeat(h)}${"<i></i>".repeat(5-h)}</span>`;
 const initials = n => n.split(/[\s-]+/).map(w=>w[0]).join('').slice(0,2).toUpperCase();
-const SIL = `<svg viewBox="0 0 100 120" aria-hidden="true"><circle cx="48" cy="42" r="21"/><path d="M6 120 C8 86 26 70 48 70 C70 70 88 86 92 120Z"/><path d="M66 58 L74 56 L84 96 L78 98Z"/><ellipse cx="68" cy="52" rx="9" ry="11" transform="rotate(-15 68 52)"/><circle cx="80" cy="84" r="9"/><path d="M22 30 C24 12 70 10 72 30 C64 22 32 22 22 30Z"/></svg>`;
 
 /* 3D block lettering builder */
 function blockHTML(text){ const t=esc(text); return `<span class="ext">${t}</span><span class="face">${t}</span><span class="glint">${t}</span><span class="grit">${t}</span>`; }
@@ -1505,10 +1508,73 @@ function readPhoto(file,name,done){
     if(!savePhotos()) bfToast("Photo added for this visit, but browser storage is full, so it won't be remembered.");
     renderWall(); if(done) done(); }; img.src=fr.result; }; fr.readAsDataURL(file);
 }
+/* ---------- drawn posters: used when there is no photo (one of twelve street drawings per emcee) ---------- */
+const ART = [
+ '<path d="M50 14a20 20 0 0 1 20 20v26a20 20 0 0 1-40 0V34a20 20 0 0 1 20-20Z"/><path d="M20 56a30 30 0 0 0 60 0M50 88v22M32 111h36" class="l"/><path d="M34 34h32M34 45h32M34 56h32" class="k"/>',
+ '<path d="M8 48h84v58H8Z"/><path d="M22 48V34a28 14 0 0 1 56 0v14" class="l"/><circle cx="29" cy="78" r="15" class="p"/><circle cx="71" cy="78" r="15" class="p"/><circle cx="29" cy="78" r="6"/><circle cx="71" cy="78" r="6"/><path d="M38 57h24" class="k"/>',
+ '<path d="m8 38 20 22 22-38 22 38 20-22-9 56H17Z"/><path d="M17 102h66" class="l"/><circle cx="8" cy="34" r="6"/><circle cx="50" cy="17" r="7"/><circle cx="92" cy="34" r="6"/><path d="M30 82h40" class="k"/>',
+ '<path d="M12 56h20L78 28v72L32 76H12Z"/><path d="m30 78 8 30h12l-7-26" /><path d="M88 46q10 18 0 36" class="l"/><path d="M42 64l24-14" class="k"/>',
+ '<circle cx="50" cy="64" r="43"/><path d="M50 30a34 34 0 0 1 34 34M50 40a24 24 0 0 1 24 24M50 98a34 34 0 0 1-34-34M50 88a24 24 0 0 1-24-24" class="k"/><circle cx="50" cy="64" r="13" class="p"/><circle cx="50" cy="64" r="4"/>',
+ '<path d="M62 10 18 70h24l-8 46 48-66H56Z"/>',
+ '<path d="M14 72a36 40 0 0 1 72 0" class="l"/><path d="M6 68h20v38H16a10 10 0 0 1-10-10ZM74 68h20v28a10 10 0 0 1-10 10H74Z"/><path d="M16 80v14M84 80v14" class="k"/>',
+ '<path d="M20 20h50l14 14v78H20Z"/><path d="M32 46h40M32 58h34M32 70h40M32 82h24" class="k"/><path d="M58 104 92 62l8 7-34 41-11 4Z" stroke="var(--bg)" stroke-width="3"/>',
+ '<path d="M12 72a36 36 0 0 1 72 0v8H12Z"/><path d="M10 80h70q18 2 20 14-40-8-90 0Z"/><path d="M48 38v40M28 46q-6 14-6 32" class="k"/>',
+ '<path d="M34 34h32v76H34Z"/><path d="M40 20h20v14H40Z"/><path d="M34 50h32M34 96h32" class="k"/><circle cx="78" cy="22" r="3.5"/><circle cx="88" cy="14" r="4.5"/><circle cx="88" cy="30" r="4.5"/><circle cx="98" cy="22" r="5"/>',
+ '<path d="M8 40h84v54H8Z"/><circle cx="32" cy="64" r="10" class="p"/><circle cx="68" cy="64" r="10" class="p"/><path d="M32 74h36" class="k"/><path d="m24 94 8-10h36l8 10Z" class="p"/><path d="M20 48h60" class="k"/>',
+ '<path d="M50 108C10 82 8 58 16 46s28-10 34 6c6-16 26-18 34-6s6 36-34 62Z"/><path d="m58 40-14 22 14 10-12 24" class="k"/>'
+];
+function artHTML(e){
+  const h=Math.abs(hash(e.name+"art")), a=((e.fame||h)*5)%ART.length, k=((e.fame||h)*3+Math.floor((e.fame||0)/4))%4;
+  const back=[
+    Array.from({length:12},(_,n)=>`<path d="M50 62 ${(50+120*Math.cos(n*.5236)).toFixed(1)} ${(62+120*Math.sin(n*.5236)).toFixed(1)} ${(50+120*Math.cos(n*.5236+.262)).toFixed(1)} ${(62+120*Math.sin(n*.5236+.262)).toFixed(1)}Z"/>`).join(""),
+    `<circle cx="50" cy="62" r="70"/><circle cx="50" cy="62" r="55" class="p"/><circle cx="50" cy="62" r="40"/>`,
+    Array.from({length:7},(_,n)=>`<path d="M${n*26-60} 125 ${n*26+10} 0h12l-70 125Z"/>`).join(""),
+    `<path d="M50-6 63 22 92 6 86 38 118 44 92 64 114 88 82 88 84 120 58 100 40 128 32 98 2 112 12 82-16 72 10 54-8 28 24 32 24 2 44 22Z"/>`
+  ][k];
+  return `<svg class="art" viewBox="0 0 100 125" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g class="b">${back}</g><g class="m" transform="rotate(${(rot(e.name+"a",8)).toFixed(1)} 50 62) translate(14 13) scale(.72)">${ART[a]}</g></svg>`;
+}
+
+/* ---------- photos with a free licence, from Wikipedia ----------
+   Only emcees with their own Wikipedia article are asked for (exact article name, so it is never somebody else).
+   A photo is shown only when its licence is public domain, CC0, CC BY or CC BY-SA, and it always gets its credit.
+   When a new free photo is added to one of these articles, it appears here by itself. */
+const WIKI = {"Abra":"Abra (rapper)", "Shehyee":"Shehyee", "Loonie":"Loonie (musician)", "Bassilyo":"Bassilyo"};
+const WIKIPHOTO = {};
+const FREE = /^(public domain|pd\b|cc0|cc by(-sa)? \d)/i;
+const plain = h => (new DOMParser().parseFromString(h||"","text/html").body.textContent||"").replace(/\s+/g," ").trim().slice(0,80);
+const httpsOnly = u => { try{ const x=new URL(u,"https://en.wikipedia.org"); if(x.protocol==="http:") x.protocol="https:"; return x.protocol==="https:"?x.href:""; }catch(_){ return ""; } };
+async function wikiPhotos(){
+  const api="https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&origin=*", get=u=>fetch(u,{referrerPolicy:"no-referrer"}).then(r=>r.json());
+  try{
+    const a=await get(`${api}&prop=pageimages&piprop=name&pilicense=free&titles=${encodeURIComponent(Object.values(WIKI).join("|"))}`);
+    const file={}; (a.query.pages||[]).forEach(p=>{ if(p.pageimage) file[p.title]=p.pageimage.replace(/_/g," "); });
+    if(!Object.keys(file).length) return;
+    const b=await get(`${api}&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=640&iiextmetadatafilter=Artist|LicenseShortName|LicenseUrl&titles=${encodeURIComponent(Object.values(file).map(f=>"File:"+f).join("|"))}`);
+    const info={}; (b.query.pages||[]).forEach(p=>{ if(p.imageinfo) info[p.title.replace(/^File:/,"")]=p.imageinfo[0]; });
+    for(const [name,title] of Object.entries(WIKI)){
+      const i=info[file[title]]; if(!i) continue;
+      const m=i.extmetadata||{}, lic=plain(m.LicenseShortName&&m.LicenseShortName.value); if(!FREE.test(lic)) continue;
+      const src=httpsOnly(i.thumburl||i.url); if(!src) continue;
+      const im=new Image(); im.referrerPolicy="no-referrer";
+      im.onload=()=>{ WIKIPHOTO[name]={src,lic,by:plain(m.Artist&&m.Artist.value)||"unknown",licUrl:httpsOnly(m.LicenseUrl&&m.LicenseUrl.value||""),page:httpsOnly(i.descriptionurl)}; showWiki(name); };
+      im.src=src;
+    }
+  }catch(_){ /* offline: the drawn posters stay */ }
+}
+function showWiki(name){
+  const e=EMCEES.find(x=>x.name===name); if(!e) return;
+  document.querySelectorAll("#wall .poster").forEach(p=>{ if(p.dataset.name===name) p.querySelector(".photo").outerHTML=photoHTML(e); });
+  if($("#modal").classList.contains("on") && $("#folder").dataset.name===name) openFile(name);
+}
+function creditHTML(e){
+  const w=WIKIPHOTO[e.name]; if(!w||MYPHOTOS[e.name]||PHOTOS[e.name]) return "";
+  return `<div class="credit">Photo: ${w.page?`<a href="${esc(w.page)}" target="_blank" rel="noopener">${esc(w.by)}</a>`:esc(w.by)}, ${w.licUrl?`<a href="${esc(w.licUrl)}" target="_blank" rel="noopener">${esc(w.lic)}</a>`:esc(w.lic)}, via Wikimedia Commons. Cropped, shown in black and white.</div>`;
+}
 function photoHTML(e,big){
-  const src=MYPHOTOS[e.name]||(typeof PHOTOS!=="undefined"&&PHOTOS[e.name])||""; const bg=BG[Math.abs(hash(e.name))%BG.length];
+  const w=WIKIPHOTO[e.name];
+  const own=MYPHOTOS[e.name]||(typeof PHOTOS!=="undefined"&&PHOTOS[e.name])||"", src=own||(w&&w.src)||""; const bg=BG[Math.abs(hash(e.name))%BG.length];
   return `<div class="photo" style="--bg:${bg}"><div class="initials">${initials(e.name)}</div>
-    ${src?`<img src="${esc(src)}" alt="${esc(e.name)}">`:SIL+`<div class="soon">PHOTO SOON</div>`}
+    ${src?`<img src="${esc(src)}" alt="${esc(e.name)}" referrerpolicy="no-referrer">`:artHTML(e)}${!big&&!own&&w?`<div class="cr">Photo: ${esc(w.by)}, ${esc(w.lic)}</div>`:""}
     ${big?"":`<div class="heat" aria-label="Heat ${e.heat} of 5">HEAT ${heatBar(e.heat)}</div>`}</div>`;
 }
 function poster(e,i,rankOn){
@@ -1556,6 +1622,7 @@ function openFile(name){
       <div>${photoHTML(e,true)}
         <div class="phbtns"><label class="phbtn"><svg class="bf-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3l2-2.5h6L17 7h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.6" fill="none" stroke="currentColor" stroke-width="2"/></svg> ${MYPHOTOS[e.name]?"CHANGE":"ADD"} PHOTO<input type="file" accept="image/*" id="phin" hidden></label>
         ${MYPHOTOS[e.name]?`<button class="phbtn ghost" id="phrm">REMOVE</button>`:""}</div>
+        ${creditHTML(e)}
         <div class="stk" style="margin-top:14px">${e.tags.map(t=>`<span class="tg-${t}">${tagLabel[t]}</span>`).join("")}</div>
         <div style="font-family:'Bungee',Impact;font-size:13px;margin-top:8px">FAME RANK #${e.fame}</div>
         <div style="font-family:'Bungee',Impact;font-size:13px;margin-top:4px">HEAT ${heatBar(e.heat)}</div>
@@ -1614,6 +1681,7 @@ $("#tape3").innerHTML=tapeText(["ISABUHAY","DOS POR DOS","LANGIT LUPA","ROAD TO 
 const io="IntersectionObserver" in window?new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target);}}),{threshold:.1}):null;
 function observe(){document.querySelectorAll(".rv:not(.in)").forEach(el=>io?io.observe(el):el.classList.add("in"));}
 function countUp(el,to){let n=0;const st=Math.max(1,Math.round(to/30));const t=setInterval(()=>{n=Math.min(to,n+st);el.textContent=n;if(n>=to)clearInterval(t);},40);}
+wikiPhotos();
 setTimeout(()=>{countUp($("#s-emcees"),EMCEES.length);countUp($("#s-angles"),EMCEES.reduce((n,e)=>n+e.angles.length,0));countUp($("#s-jokes"),EMCEES.reduce((n,e)=>n+e.jokes.length,0));},1700);
 
 /* ---------- scribble-tag wall background (generated, tiles seamlessly) ---------- */
